@@ -1,3 +1,5 @@
+[![Playwright Tests](https://github.com/EvgeniySer/control-dot-1-Support_Testing_Evgeniy_S/actions/workflows/playwright.yml/badge.svg)](https://github.com/EvgeniySer/control-dot-1-Support_Testing_Evgeniy_S/actions/workflows/playwright.yml)
+
 # Проверка списка студентов в Playwright
 
 Учебный сайт на React основан на [проекте H3mWl](https://gitverse.ru/hexlet-college/v1-Evgenskiy-H3mWl). Добавлены форма поиска и страница «О сайте».
